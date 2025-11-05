@@ -1,0 +1,153 @@
+.parte2 {
+  border: none;
+  height: 200px;
+  width: 350px;
+  background-color: #a7c7e7; /* azul pastel suave */
+}
+
+.parte1 {
+  display: flex;
+  gap: 25px;
+  margin-left: 20px;
+  margin-top: 10px;
+}
+
+.parte3 {
+  background-color: #7ea6d6; /* azul más intenso pero aún pastel */
+  height: 55px;
+  width: 350px;
+  gap: 25px;
+}
+
+.imagen {
+  width: 80px;
+  height: 80px;
+  border-radius: 100px;
+  margin: 10px;
+}
+
+.dave {
+  color: #f9fbfd;
+  font-size: 20px;
+  margin-top: -10px;
+}
+
+.ubi {
+  width: 10px;
+}
+
+.ubicacion {
+  color: #f1f7fc;
+  margin-top: -10px;
+  font-size: 10px;
+  font-family: sans-serif;
+}
+
+.gui {
+  width: 10px;
+}
+
+.perro {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: auto;
+  font-family: sans-serif;
+  background-color: #d6e9f8; /* celeste pastel */
+  border: solid 2px #8ab6d6;
+  border-radius: 10px;
+}
+
+.button,
+.mono,
+.mono1,
+.munardo {
+  background-color: #7da9cf; /* azul pastel medio */
+  color: white;
+  border-radius: 3px;
+}
+
+.nya {
+  background-color: #a2c2e0;
+  height: 50px;
+  width: 220px;
+  gap: 25px;
+}
+
+.nya2 {
+  border: none;
+  height: 80px;
+  width: 220px;
+  background-color: #6d9dc5;
+  color: white;
+}
+
+.puro {
+  color: white;
+  font-size: 14px;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande',
+    'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.pepe {
+  background-color: #98c1d9;
+  height: 50px;
+  width: 220px;
+  gap: 25px;
+}
+
+.popi {
+  border: none;
+  height: 180px;
+  width: 220px;
+  background-color: #5d89b0;
+  color: white;
+}
+
+.ñaña {
+  background-color: #cbe4f5;
+  height: 50px;
+  width: 350px;
+  gap: 25px;
+}
+
+.ñiñi {
+  border: none;
+  height: 180px;
+  width: 350px;
+  background-color: #7faed2;
+  color: white;
+}
+
+/* Botones generales */
+.color-button {
+  background-color: #85b8d8;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.color-button:hover {
+  background-color: #a3c9e9;
+}
+
+/* Botones de likes */
+.sum-button,
+.sum-button2 {
+  font-size: 20px;
+  padding: 10px 20px;
+  background-color: #5b9bd5; /* azul pastel vibrante */
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.sum-button:hover,
+.sum-button2:hover {
+  background-color: #7cb3e0;
+}
